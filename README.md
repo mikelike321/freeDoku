@@ -1,8 +1,4 @@
 # freeDoku
-Dieses System ist eine **High-Performance "Flat-File" Lösung** für technische Dokumentation. Es verzichtet bewusst auf komplexe Datenbanken zugunsten von Geschwindigkeit, Sicherheit und Portabilität.
-
-
-# freeDoku
 
 **freeDoku** ist eine schlanke, datenbankfreie Wissensdatenbank / Wiki-Software für XAMPP (PHP 8.x). Alle Inhalte werden in einer einzigen JSON-Datei gespeichert. Kein Composer, kein npm, kein Build-Schritt — einfach entpacken und loslegen.
 
